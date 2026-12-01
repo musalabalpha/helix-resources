@@ -25,6 +25,10 @@ Skills reutilizables, una carpeta por skill. Se consultan y se copian sueltas, n
 - [`mapa-de-horizontes/`](skills/mapa-de-horizontes/) — lo que viene en tres horizontes (hoy–mañana, semana, trimestre), cada renglón con evidencia y cruzado contra lo más reciente para no proponer lo que ya se hizo; termina en una sola línea de foco.
 - [`diseno-de-prompts/`](skills/diseno-de-prompts/) — prompts listos para usar: modo express por defecto con supuestos marcados, modo doctor para auditar, verificación de que cada nombre citado existe y entrega donde el usuario lo va a encontrar.
 
+### [`groundwork/`](groundwork/) — los 7 skills base
+
+Siete skills que se instalan juntos pegando un texto en Claude Code: `contexto`, `descargar`, `prompt-engineer`, `decidir`, `aterrizar`, `buenos-dias` y `wrap-it-up`. Las instrucciones están en su README.
+
 ## Regla de entrada
 
 Las metodologías propietarias de Musa no se publican aquí. Toda incorporación requiere su autorización explícita.
