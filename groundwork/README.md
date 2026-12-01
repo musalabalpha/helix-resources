@@ -24,11 +24,11 @@ Los 7 skills base para trabajar con Claude Code. Un skill es una instrucción gu
 Instala los 7 skills de https://github.com/musalabalpha/helix-resources/tree/main/groundwork/skills en mi carpeta personal de skills de Claude Code (~/.claude/skills en Mac, %USERPROFILE%\.claude\skills en Windows).
 
 Hazlo así:
-1. Descarga el repositorio https://github.com/musalabalpha/helix-resources en una carpeta temporal. Usa git clone; si no hay git, baja https://github.com/musalabalpha/helix-resources/archive/refs/heads/main.zip y descomprímelo.
+1. Descarga el repositorio https://github.com/musalabalpha/helix-resources en una carpeta temporal. Usa git clone; si no hay git, baja https://github.com/musalabalpha/helix-resources/archive/refs/heads/main.zip y descomprímelo (la carpeta se llamará helix-resources-main).
 2. Crea mi carpeta de skills si no existe.
 3. Copia ahí las 7 carpetas de groundwork/skills: aterrizar, buenos-dias, contexto, decidir, descargar, prompt-engineer y wrap-it-up. Cada una lleva SKILL.md y learnings.md.
 4. Si ya tengo un skill con el mismo nombre, no lo sobrescribas: pregúntame primero.
-5. Borra la carpeta temporal.
+5. Borra solo la carpeta temporal que tú creaste.
 6. Al final lista lo que instalaste y dime cómo se llama a cada skill.
 
 No instales nada más y no cambies ningún otro archivo.

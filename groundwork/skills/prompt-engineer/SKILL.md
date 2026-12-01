@@ -5,8 +5,6 @@ description: Úsalo cuando necesites un prompt («hazme el prompt para…», «a
 
 # prompt-engineer
 
-> Versión para el equipo de un skill que uso todos los días. La técnica es la misma.
-
 ## Qué es
 
 Diseña, mejora y revisa prompts para que Claude entregue lo que quieres, en la forma que quieres, a la primera. Menos vueltas de «no, así no».

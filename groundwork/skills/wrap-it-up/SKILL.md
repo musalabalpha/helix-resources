@@ -30,7 +30,7 @@ Guarda el estado del trabajo para que quien lo retome —tú mañana, o alguien 
 | **Qué te toca** | Lo que le toca a cada persona, con nombre y fecha | Nadie se queda esperando |
 | **Dónde retomar** | Lo primero que se hace al volver, y dónde quedaron los archivos | Se arranca sin decidir |
 
-Es el mismo formato en el `CLAUDE.md`, en la bitácora y en el cuaderno del taller. No lo cambies.
+Es el mismo formato en el `CLAUDE.md` y en la bitácora. No lo cambies.
 
 ## Lo que casi todos saltan: la causa de lo que se trabó
 

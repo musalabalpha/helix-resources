@@ -53,9 +53,9 @@ Un plan tiene una sola ruta: la que escogiste.
 
 ## La ficha del primer flujo
 
-Si el plan es el primer flujo del equipo, además del plan llena la ficha de la Hoja 8 del cuaderno con los mismos datos: nombre del flujo · qué tarea quita y a quién · dueño (una sola persona) · fecha de arranque · cómo se mide (horas por semana antes y después) · dónde vive la plantilla · primera revisión. El dueño es el «Responsable», la fecha de arranque es la «Fecha» del primer paso y «Cómo se mide» es el mismo renglón del plan. Una idea queda **acordada** cuando tiene dueño, fecha y cómo se mide.
+Si el plan es el primer flujo del equipo, además del plan llena la ficha del flujo con los mismos datos: nombre del flujo · qué tarea quita y a quién · dueño (una sola persona) · fecha de arranque · cómo se mide (horas por semana antes y después) · dónde vive la plantilla · primera revisión. El dueño es el «Responsable», la fecha de arranque es la «Fecha» del primer paso y «Cómo se mide» es el mismo renglón del plan. Una idea queda **acordada** cuando tiene dueño, fecha y cómo se mide.
 
-Con el «sí» de la persona, guarda la ficha en `plano.md` (sección «Ficha del flujo acordado»), mueve la idea a la columna «Acordado» del tablero de ideas de ese archivo y agrega la fila del flujo a `catalogo-kit.md`. El cambio se sube con git.
+Con el «sí» de la persona, guarda la ficha en `plano.md` (sección «Ficha del flujo acordado»), mueve la idea a la columna «Acordado» del tablero de ideas de ese archivo y agrega la fila del flujo a `catalogo-kit.md`. Si esos archivos no existen, propón crearlos. Si la carpeta usa git, el cambio se sube con git.
 
 ## Un responsable por paso
 

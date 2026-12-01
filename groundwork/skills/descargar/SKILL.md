@@ -5,7 +5,7 @@ description: Úsalo cuando tienes una idea en la cabeza pero no sabes cómo pedi
 
 # descargar
 
-> En The Helix Way esta técnica se llama **inverse prompting**.
+> Esta técnica se llama **inverse prompting**.
 
 ## Qué es
 
