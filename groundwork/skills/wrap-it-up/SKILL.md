@@ -66,6 +66,10 @@ Si algo falló, va en **Qué quedó** como lo que es: *«Se probó el enfoque X 
 
 **No maquilles el cierre.** El cierre es para ti mañana, y tú mañana necesita la verdad, no el reporte.
 
+## Ponle nombre a la conversación
+
+Al terminar, renombra la conversación para encontrarla después en la lista de la izquierda: «DD-mmm · tema» (por ejemplo, «02-dic · tickets de soporte»). Busca entre tus herramientas una cuyo nombre contenga `set_session_title`: existe en la pestaña Code de la app de escritorio y en las sesiones remotas. Si no hay ninguna (terminal o chat normal), escribe el nombre en un bloque de código al final del cierre para que la persona lo copie.
+
 ## Errores comunes
 
 | Error | Qué pasa | Qué hacer |
@@ -84,6 +88,8 @@ Si algo falló, va en **Qué quedó** como lo que es: *«Se probó el enfoque X 
 `buenos-dias` abre el día y `wrap-it-up` lo cierra: lo que dejas en «Dónde retomar» es lo primero que ve el arranque de mañana.
 
 `wrap-it-up` alimenta a `contexto`: lo que aprendes de tus procesos y de lo que se traba seguido es contexto que vale mantener. Si lo mismo se trabó en tres cierres, eso ya no es un tropiezo, es un problema de proceso.
+
+Si en la sesión salió una tarea que se repite y nadie la ha vuelto proyecto, ponla en **Qué falta** como propuesta: «Proyecto sugerido: <nombre>, que entregaría <qué>». Así la sugerencia no se pierde aunque nadie la haya aceptado en el momento.
 
 ## Cómo aprende este skill
 
